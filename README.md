@@ -65,6 +65,5 @@ I am a 4th-year **Computer Science & Engineering** student passionate about buil
 *   💼 **LinkedIn:** [linkedin.com/in/piyush-mishra-a4212b2a5](https://linkedin.com/in/piyush-mishra-a4212b2a5)
 *   📧 **Email:** [piyush.s.mishra77@gmail.com](mailto:piyush.s.mishra77@gmail.com)
 *   🌐 **Portfolio:** [psmish77.github.io/Portfolio/](https://psmish77.github.io/Portfolio/)
-*   📞 **Phone:** +91 77969 77247
 
 ⭐ *Always learning, always building!*
