@@ -1,69 +1,63 @@
-# Hi there, I'm Piyush Mishra 👋 
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Software+Developer;AI%2FML+Enthusiast;Cybersecurity+Analyst" alt="Typing SVG" />
-</p>
+# 👋 Hi, I'm Piyush Mishra
 
-I am a 4th-year **Computer Science & Engineering** student passionate about building secure, intelligent, and scalable applications. My experience bridges the gap between software development, artificial intelligence, and cybersecurity analysis.
+### Backend Developer · Java · Spring Boot · AI Model Evaluator
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-psmish77.github.io-2563eb?style=for-the-badge)](https://psmish77.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/piyush-mishra-a4212b2a5)
+[![Email](https://img.shields.io/badge/Email-piyush.s.mishra77@gmail.com-ea4335?style=for-the-badge&logo=gmail)](mailto:piyush.s.mishra77@gmail.com)
+
+📍 **Nagpur, Maharashtra, India** · 🎓 Final-year **B.Tech CSE** (graduating **2027**, CGPA **8.36**) · 🗣️ Hindi & Marathi native · English fluent
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-*   🎓 Pursuing a **B.Tech in Computer Science & Engineering** (2023 - 2027) with an academic score of **8.36 CGPA**.
-*   🏆 Engineered a gamified learning platform prototype utilizing Google AI Studio and Firebase for the **Smart India Hackathon (SIH)**.
-*   🛡️ Trained in corporate security simulations with focus areas in Identity & Access Management (IAM), log analysis, and breach mitigation.
-*   💼 Interested in roles related to **Software Development**, **AI/ML**, and **Cybersecurity**.
+I'm a final-year Computer Science student at **Priyadarshini Bhagwati College of Engineering, Nagpur**, building secure, modular backends with **Java, Spring Boot, MySQL and REST APIs** — with a rare second lens from **~1 year of freelance AI work at Outlier AI** evaluating LLMs for accuracy, reasoning, instruction-following, naturalness and safety.
 
----
+> 💡 **Open to intern / fresher backend & AI roles.**
 
-## 🛠️ Tech Stack & Skills
+## 💼 Experience
 
-### 💻 Languages & Development
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 🤖 AI Model Evaluator & Data Annotator — Outlier AI *(Freelance · ~1 year · Remote)*
+- Evaluated & compared LLM responses: factual accuracy, relevance, reasoning, fluency, creativity, naturalness, instruction-following
+- Designed social-scenario prompts, evaluation problems & benchmark tasks; assessed empathy and contextual appropriateness
+- Conversational & speech-to-speech evaluation, multimodal/image annotation, audio QA, structured **RLHF** feedback under strict guidelines
 
-### ⚙️ Frameworks & Tools
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## 🛠️ Skills
 
-### 🛡️ Specialized Competencies
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0F172A?style=for-the-badge&logo=guardsquare&logoColor=white)
-![IAM](https://img.shields.io/badge/IAM-Access_Control-4F46E5?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-Google_AI_Studio-06B6D4?style=for-the-badge)
+**Backend:** Java · Spring Boot · MySQL · REST APIs · JWT Authentication · Python
+**Frontend:** HTML · CSS · JavaScript
+**AI Evaluation:** LLM Evaluation · Data Annotation · RLHF Feedback · Speech-to-Speech · Multimodal QA · Audio Annotation
+**Tools:** Git & GitHub · Firebase · Excel / Google Sheets · Power BI · AI Agents
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🌟 Featured Projects & Certifications
+## 🌟 Featured Projects
 
-*   **SIH Hackathon Prototype**: Developed an educational web tool leveraging Google AI Studio APIs and optimized Firebase load times by 20% in low-bandwidth environments.
-*   **Java Full Stack Developer (Spring Boot, MySQL)**: Built RESTful back-end APIs integrated with interactive frontend web interfaces.
-*   **Cybersecurity Analyst Job Simulations**:
-    *   **TCS Simulation**: Managed enterprise Access Governance, IAM policies, and Role-Based Access Control audits.
-    *   **Deloitte Australia Simulation**: Conducted forensic analysis on server logs to identify suspicious threat activities and supported breach mitigation procedures.
-    *   **IBM SkillsBuild**: Acquired foundational credentials in AI systems implementation and general security principles.
+### 🎓 Gamified Learning Platform — *Smart India Hackathon*
+Gamified learning prototype (Google AI Studio + Firebase) with 10+ interactive modules for rural accessibility, optimised for low-bandwidth environments.
 
----
+### 🛒 E-Commerce REST API Backend — *Personal Project*
+Spring Boot REST backend: **JWT auth**, role-based Admin/Customer access, **20+ endpoints**, MySQL indexing, DTO validation, global exception handling, layered architecture.
 
-## 📈 GitHub Activity & Streak
+## 🎓 Education & Certifications
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=psmish77&theme=tokyonight&hide_border=true" alt="Piyush's GitHub Streak" width="49%" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=psmish77&theme=tokyonight&hide_border=true" alt="Piyush's Activity Graph" width="49%" />
-</p>
+- **B.Tech CSE** — Priyadarshini Bhagwati College of Engineering, Nagpur · Final year · Graduating **2027** · CGPA **8.36**
+- Java Full Stack Developer (Spring Boot, MySQL)
+- IBM SkillsBuild — Getting Started with Artificial Intelligence
+- IBM / Coursera — Generative AI: Introduction & Applications
 
----
+## 📫 Connect
 
-## 🤝 Connect with Me
+🌐 [Portfolio](https://psmish77.github.io/Portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/piyush-mishra-a4212b2a5) · ✉️ piyush.s.mishra77@gmail.com
 
-*   💼 **LinkedIn:** [linkedin.com/in/piyush-mishra-a4212b2a5](https://linkedin.com/in/piyush-mishra-a4212b2a5)
-*   📧 **Email:** [piyush.s.mishra77@gmail.com](mailto:piyush.s.mishra77@gmail.com)
-*   🌐 **Portfolio:** [psmish77.github.io/Portfolio/](https://psmish77.github.io/Portfolio/)
-
-⭐ *Always learning, always building!*
+<div align="center"><i>Java · Spring Boot · AI Evaluation — building backends, judging models.</i></div>
